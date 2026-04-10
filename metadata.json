@@ -1,0 +1,5 @@
+{
+  "name": "AR-Scan & QR-Deploy",
+  "description": "High-end 3D scanning and AR deployment platform. Scan objects, process models, and generate QR codes for instant WebAR viewing.",
+  "requestFramePermissions": ["camera"]
+}
